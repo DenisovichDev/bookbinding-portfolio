@@ -14,7 +14,7 @@ export default class {
 <a class="identity" href="${asset('/')}">
   <img
     class="site-logo"
-    src="${asset('/assets/logo.png')}"
+    src="${asset('/assets/logo_back.png')}"
     alt=""
     width="48"
     height="48"
