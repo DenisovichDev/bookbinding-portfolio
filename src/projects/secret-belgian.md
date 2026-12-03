@@ -27,7 +27,7 @@ I am a fan of any binding method that uses minimal adhesives. For Crisscross, th
 
 {% figure "/assets/images/cc - 4.webp" %}
 
-I designed the pages based on old recipe cards that used to be a thing. The covering material I used 
+I designed the pages based on old recipe cards that used to be a thing. 
 
 {% figure "/assets/images/cc - 3.webp" %}
 
