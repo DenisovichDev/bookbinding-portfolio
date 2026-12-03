@@ -4,21 +4,15 @@ title: About
 permalink: /about/
 ---
 <div class="about-page prose">
-<p class="eyebrow">The Binder</p>
 <h1>About Me</h1>
-<p class="lede">A place for the work, and the things learned in making it.</p>
-<p class="demo-note">Replace this page with your own introduction before publishing.</p>
 
-## A little about me
+{% figure "/assets/images/portrait.webp" %}
 
-Introduce yourself here: how you came to bookbinding, the kinds of books you enjoy making, and what draws you to the craft. A few thoughtful paragraphs are enough.
+Hi, I'm Rishi, a hobby bookbinder currently based on Durham, North Carolina. Though almost all of my bookbinding work had been done in Calcutta, India. I have been a hobby bookbinder ever since I came across a documentary about traditional Irish bookbinding. I have been experimenting with the craft ever since. 
 
 ## About this collection
 
-Describe what you want to document here. This might include finished bindings, models of historical structures, experiments with materials, or notes on techniques you are learning.
+I wanted a place to properly catalogue my work (or at least most of it) and write my memory of working on them. A blogpage made the most sense. I don't want this to be a very serious blog, but I do want to maintain documenting what I am working on and my influences. This is also a great way to show my work off as a portfolio. 
 
-## Get in touch
-
-You can add contact details here, or set the email field in the site settings to show a contact link in the footer.
 
 </div>
