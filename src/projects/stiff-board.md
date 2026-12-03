@@ -6,7 +6,7 @@ order: 5
 structure: "Stiffened board binding"
 materials: "Bookboard, cloth, marbled cover paper"
 size: "A6"
-cover: "/assets/images/sb- - 1.png"
+cover: "/assets/images/sb- - 1.webp"
 sample: false
 draft: false
 ---
@@ -15,9 +15,9 @@ The German stiff-board binding is probably my favourite way to quickly bind a bo
 
 This german binding method is perfect when you have to a quick draft of something, while making it look finished. Which is why it is perfect for cases like binding university lecture notes, compiling research papers, binding from eBooks, or... binding a short story you have written as a gift.
 
-{% figure "/assets/images/sb- - 5.png", "", "" %}
-{% figure "/assets/images/sb- - 7.png", "", "" %}
-{% figure "/assets/images/sb- - 6.png", "", "" %}
+{% figure "/assets/images/sb- - 5.webp", "", "" %}
+{% figure "/assets/images/sb- - 7.webp", "", "" %}
+{% figure "/assets/images/sb- - 6.webp", "", "" %}
 
 The process can vary vastly depending on your needs. For me, I always prefer a French link-stitch over anything else, so the signatures are all sewn in that manner. As you may guess, it's definitely not the traditional German way to do it. Maybe one day I will do a proper study where I recreate historical bindings. 
 
@@ -26,15 +26,15 @@ The first few examples I have given were made as a gift for my father on his bir
 
 The first time, however, I made a book with this binding was when I bound a short story that I had written.
 
-{% figure "/assets/images/sb- - 4.png", "", "" %}
+{% figure "/assets/images/sb- - 4.webp", "", "" %}
 
 I had once written a short story for my partner when we started dating, as a birthday gift. However, at that time I had spiral bound it for her, like a proof copy. After some revisions, it only made sense that I properly bind it so that she has something to keep. No disrespect to spirals, it's an excellent choice when you want to put together a gathering of loose leaves while incorporating a bunch of plastic into your books. But it is no binding to keep around. So, eventually, they all end up in a landfill one way or the other. 
 
 Sorry, I had to manifest my inner German for these banger jokes.
 
-{% figure "/assets/images/sb- - 1.png", "", "" %}
-{% figure "/assets/images/sb- - 3.png", "", "" %}
-{% figure "/assets/images/sb- - 2.png", "", "" %}
+{% figure "/assets/images/sb- - 1.webp", "", "" %}
+{% figure "/assets/images/sb- - 3.webp", "", "" %}
+{% figure "/assets/images/sb- - 2.webp", "", "" %}
 
 That's it for Stiff Boards. I am planning to come back to it for binding my lecture notes in Grad-school. Cheers.
 

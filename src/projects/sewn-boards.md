@@ -6,7 +6,7 @@ order: 3
 structure: "Sewn boards binding"
 materials: "Card-stock, marbled cover paper, barley paper"
 size: "A6"
-cover: "/assets/images/sewn-board-1.png"
+cover: "/assets/images/sewn-board-1.webp"
 sample: false
 draft: false
 ---
@@ -15,14 +15,14 @@ A few examples from my studies on Gary Frost's sewn-board binding. This is proba
 
 ## Gallery
 
-{% figure "/assets/images/sewn-board-2.png", "", "" %}
+{% figure "/assets/images/sewn-board-2.webp", "", "" %}
 
-{% figure "/assets/images/sewn-board-4.png", "", "" %}
+{% figure "/assets/images/sewn-board-4.webp", "", "" %}
 
 There has been a considerable amount of literature especially by Gary Frost and, most recently, Karen Hanmer. And they always seem to prefer this breakaway type spine (with or without a spine stiffener). Honestly I wasn't a big fan of that sort of spine structure at first, but now I have come to appreciate it. If you know how it works you can easily integrate it into different bindings as well (and indeed I *have* done it).
 
-{% figure "/assets/images/sewn-board-3.png", "", "" %}
-{% figure "/assets/images/sewn-board-5.png", "", "" %}
+{% figure "/assets/images/sewn-board-3.webp", "", "" %}
+{% figure "/assets/images/sewn-board-5.webp", "", "" %}
 
 ## Reflections
 

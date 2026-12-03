@@ -6,7 +6,7 @@ order: 2
 structure: "Square back case binding"
 materials: "Printed 90GSM copier paper, marbled paper, handmade buckram"
 size: "A5"
-cover: "/assets/images/nyt01.png"
+cover: "/assets/images/nyt01.webp"
 coverAlt: "Abstract book illustration used as a photograph placeholder."
 sample: false
 draft: false
@@ -16,19 +16,19 @@ Did you know if you have a New York Times subscription, you can download printab
 
 ## Process and image gallery
 
-{% figure "/assets/images/nyt02.png" %}
+{% figure "/assets/images/nyt02.webp" %}
 
 After typesetting for A3 in Quarto, we had them printed out by quite an incompetent printer. We folded and cut the sheets, and then I showed her the French link-stitch which she used to sew the text block. We trimmed the book by hand, though I must say I cut too much out from the fore edge. We made the half cloth cover with some really nice marbled handmade paper. There was a bit of blood shed, but she recovered quickly, and we finished the book in three sessions.
 
-{% figure "/assets/images/nyt03.png", "", "If you look closely you can see that the puzzle and the clues are from different dates. Oops." %}
+{% figure "/assets/images/nyt03.webp", "", "If you look closely you can see that the puzzle and the clues are from different dates. Oops." %}
 
 Due to a stupid typesetting mistake on my part, the pages got offset by one. So now while solving a crossword, you need to turn the page to see the clues. But every book has its quirks.
 
-{% figure "/assets/images/nyt04.png" %}
+{% figure "/assets/images/nyt04.webp" %}
 
-{% figure "/assets/images/nyt05.png" %}
+{% figure "/assets/images/nyt05.webp" %}
 
-{% figure "/assets/images/nyt01.png" %}
+{% figure "/assets/images/nyt01.webp" %}
 
 This book will always hold a special place in my heart for all the fun we had making it together.
 
