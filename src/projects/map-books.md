@@ -11,7 +11,7 @@ sample: false
 draft: false
 ---
 
-This is an age old idea, a lot of people have done it. One thing I had done, like, weeks before starting this project was to laminate the maps with cardstock. That was trickier than I expected it to be. The paper was too thin to handle, so I used starch with PVA to make it a bit forgiving. If you don't know, mix dires a bit slower than straight PVA (while adding more moisture, causing warping).
+This is an age-old idea, a lot of people have done it. One thing I had done, like, weeks before starting this project was to laminate the maps with cardstock. That was trickier than I expected it to be. The paper was too thin to handle, so I used starch with PVA to make it a bit forgiving. If you don't know, mix dires a bit slower than straight PVA (while adding more moisture, causing warping). I used light blue cardstock for the lamination because of obvious reasons.
 
 
 {% figure "/assets/images/map02.png" %}

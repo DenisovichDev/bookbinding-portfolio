@@ -11,7 +11,7 @@ sample: false
 draft: false
 ---
 
-A few examples from my studies on Gary Frost's sewn-board binding. This is probably one of the best binding structures that I have come across, given the low effort. Incidentally it's also very easy for a beginner to try.
+A few examples from my studies on Gary Frost's sewn-board binding. This is probably one of the best binding structures that I have come across, given the low-ish effort it takes. Incidentally it's also the perfect binding structure for a beginner to try.
 
 ## Gallery
 
@@ -24,6 +24,6 @@ There has been a considerable amount of literature especially by Gary Frost and,
 {% figure "/assets/images/sewn-board-3.png", "", "" %}
 {% figure "/assets/images/sewn-board-5.png", "", "" %}
 
-## Notes for next time
+## Reflections
 
 I want to try and cover the visible bookboard at the head and tail. At the time I thought it wasn't worth it, but I have seen some really well-made sewn board pieces by others, and it really makes a big difference to hide the exposed board.

@@ -26,6 +26,10 @@ Due to a stupid typesetting mistake on my part, the pages got offset by one. So 
 
 {% figure "/assets/images/nyt04.png" %}
 
+{% figure "/assets/images/nyt05.png" %}
+
+{% figure "/assets/images/nyt01.png" %}
+
 This book will always hold a special place in my heart for all the fun we had making it together.
 
 
