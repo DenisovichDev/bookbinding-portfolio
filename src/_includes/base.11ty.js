@@ -21,7 +21,7 @@ export default class {
   >
   <span class="identity-text">
     <span class="site-title">${escape(site.name)}</span>
-    <span class="site-subtitle">${escape(site.title)}</span>
+    <span class="site-subtitle">${escape(site.subtitle)}</span>
   </span>
 </a>
 <nav aria-label="Main navigation"><a href="${asset('/')}"${work ? ' aria-current="page"' : ''}>Work</a><a href="${asset('/about/')}"${page.url === '/about/' ? ' aria-current="page"' : ''}>About</a></nav></header>
